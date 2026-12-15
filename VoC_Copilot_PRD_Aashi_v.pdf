@@ -1,0 +1,1141 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 11 0 R 14 0 R 16 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 10 0 R ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 12113
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.352941 .407843 .439216 rg
+BT 1 0 0 1 39.68504 22.67717 Tm (Voice of Customer Copilot - PRD) Tj T* ET
+BT 1 0 0 1 530.2386 22.67717 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 45.68504 776.874 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 4 Tm /F2 21 Tf 25 TL (Voice of Customer Copilot) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 773.874 cm
+Q
+q
+1 0 0 1 45.68504 762.174 cm
+q
+.352941 .407843 .439216 rg
+BT 1 0 0 1 0 2.7 Tm /F1 9 Tf 11.7 TL (Product Requirements Document | Aashi Bajpai | December 2026 | Concept stage \(v1\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 39.68504 728.274 cm
+q
+.901961 .945098 .937255 rg
+n 0 30.4 515.9055 -30.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 2 cm
+q
+BT 1 0 0 1 0 14.4 Tm 11.7 TL /F2 9 Tf .121569 .164706 .188235 rg (One line:) Tj /F1 9 Tf ( A simple web tool that turns hundreds of scattered customer comments into clear themes, each backed by real) Tj T* (quotes, so a Product Manager can decide what to fix first.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.058824 .419608 .4 RG
+.6 w
+n 0 30.4 m 515.9055 30.4 l S
+n 0 0 m 515.9055 0 l S
+n 0 0 m 0 30.4 l S
+n 515.9055 0 m 515.9055 30.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.68504 705.274 cm
+q
+.058824 .419608 .4 rg
+BT 1 0 0 1 0 2.5 Tm /F2 12.5 Tf 15 TL (1. The problem) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 667.174 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 26.1 Tm /F1 9 Tf 11.7 TL (This started as my own problem. Before buying skincare, I check reviews on Nykaa, Tira, Google and ChatGPT. I still bought a) Tj T* -0.119062 Tw (toner that did not suit me. The warning I needed was in a Reddit thread I found too late. The feedback was spread across many) Tj T* 0 Tw (places, so the pattern stayed hidden.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 628.574 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 26.1 Tm /F1 9 Tf 11.7 TL (Product Managers have the same problem at a bigger scale. Reviews, support tickets and surveys sit in different places, and) Tj T* (someone has to read them by hand to find what customers want. That is slow and inconsistent, and one loud complaint can) Tj T* (look more important than a problem hundreds of people share.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 601.674 cm
+q
+BT 1 0 0 1 0 14.4 Tm 11.7 TL /F2 9 Tf .121569 .164706 .188235 rg (Problem statement \(my assumption, to be tested\):) Tj /F1 9 Tf ( PMs at small teams spend hours each week reading feedback by hand) Tj T* (and still cannot show their Lead how widespread a problem is.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 584.674 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2.2 Tm /F2 9.8 Tf 12 TL (How PMs handle it today) Tj T* ET
+Q
+Q
+q
+1 0 0 1 39.68504 511.874 cm
+q
+.058824 .419608 .4 rg
+n 0 70.8 515.9055 -15.2 re f*
+.901961 .945098 .937255 rg
+n 0 40.4 515.9055 -15.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 58.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Option) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.3188 58.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Where it falls short) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 43 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Spreadsheets and manual tagging) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.3188 43 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Hours of work every week. Two people tag the same comment differently.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 27.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (ChatGPT on pasted feedback) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.3188 27.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (No reliable counts. It can rewrite or invent quotes, so a PM cannot trust it in a meeting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 2.6 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Enterprise tools \(Thematic,) Tj T* (Enterpret\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.3188 2.6 cm
+q
+BT 1 0 0 1 0 12 Tm 10 TL /F1 8 Tf .121569 .164706 .188235 rg (Built for large teams. Two things I will check: price and setup effort for small teams, and how well they) Tj T* (handle Hindi/Hinglish. ) Tj /F2 8 Tf (My difference:) Tj /F1 8 Tf ( every quote is checked against the source file.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .811765 .796078 RG
+.4 w
+n 0 70.8 m 515.9055 70.8 l S
+n 0 0 m 515.9055 0 l S
+n 0 0 m 0 70.8 l S
+n 515.9055 0 m 515.9055 70.8 l S
+n 0 55.6 m 515.9055 55.6 l S
+n 0 40.4 m 515.9055 40.4 l S
+n 0 25.2 m 515.9055 25.2 l S
+n 142.3188 0 m 142.3188 70.8 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.68504 488.874 cm
+q
+.058824 .419608 .4 rg
+BT 1 0 0 1 0 2.5 Tm /F2 12.5 Tf 15 TL (2. Who it is for) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 474.174 cm
+q
+BT 1 0 0 1 0 2.7 Tm 11.7 TL /F2 9 Tf .121569 .164706 .188235 rg (Main user:) Tj /F1 9 Tf ( An Associate PM or PM at a startup or mid-sized team who reads customer feedback every week.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 458.974 cm
+q
+BT 1 0 0 1 0 2.7 Tm 11.7 TL /F2 9 Tf .121569 .164706 .188235 rg (Also reads the output:) Tj /F1 9 Tf ( The Product Lead, who needs to know which problems are widespread.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 432.074 cm
+q
+BT 1 0 0 1 0 14.4 Tm -0.098324 Tw 11.7 TL /F2 9 Tf .121569 .164706 .188235 rg (What they want:) Tj /F1 9 Tf ( "When feedback comes from many places, I want to quickly see the biggest recurring problems with proof, so) Tj T* 0 Tw (I can prioritise with confidence.") Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 405.174 cm
+q
+BT 1 0 0 1 0 14.4 Tm 11.7 TL /F2 9 Tf .121569 .164706 .188235 rg (Goal of v1:) Tj /F1 9 Tf ( A PM uploads one CSV and, in under 10 minutes, gets themes they can trust and can show to their Lead. If the) Tj T* (PM can also record a decision, the tool has done its job.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 382.174 cm
+q
+.058824 .419608 .4 rg
+BT 1 0 0 1 0 2.5 Tm /F2 12.5 Tf 15 TL (3. How it works) Tj T* ET
+Q
+Q
+q
+1 0 0 1 39.68504 237.974 cm
+q
+.058824 .419608 .4 rg
+n 0 141.2 515.9055 -15.2 re f*
+.901961 .945098 .937255 rg
+n 0 100.8 515.9055 -25.2 re f*
+.901961 .945098 .937255 rg
+n 0 50.4 515.9055 -25.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 128.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 93.94923 128.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (What happens) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.7269 128.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Why it matters) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 113.4 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (1. Upload) Tj T* ET
+Q
+Q
+q
+1 0 0 1 93.94923 103.4 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (PM uploads a CSV. Presets cover common exports like Play Store and) Tj T* (Zendesk.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.7269 113.4 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Easy start, no integrations needed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 88.2 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (2. Check and clean) Tj T* ET
+Q
+Q
+q
+1 0 0 1 93.94923 78.2 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (The tool finds empty rows, malformed rows and duplicates, and shows) Tj T* (how many were kept and removed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.7269 88.2 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (PM knows exactly what was analysed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 63 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (3. Find themes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 93.94923 53 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (AI reads the comments and groups similar ones \(for example, "slow) Tj T* (delivery"\). Each theme shows a count, a share and a sentiment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.7269 63 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Patterns become visible.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 37.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (4. See the proof) Tj T* ET
+Q
+Q
+q
+1 0 0 1 93.94923 27.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (PM clicks a theme to read the real comments behind it, with date and) Tj T* (source.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.7269 37.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (PM can verify before trusting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 12.6 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (5. Decide) Tj T* ET
+Q
+Q
+q
+1 0 0 1 93.94923 12.6 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (PM marks a theme as "acted on" and adds a short note.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.7269 2.6 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Feedback becomes a documented) Tj T* (decision.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .811765 .796078 RG
+.4 w
+n 0 141.2 m 515.9055 141.2 l S
+n 0 0 m 515.9055 0 l S
+n 0 0 m 0 141.2 l S
+n 515.9055 0 m 515.9055 141.2 l S
+n 0 126 m 515.9055 126 l S
+n 0 100.8 m 515.9055 100.8 l S
+n 0 75.6 m 515.9055 75.6 l S
+n 0 50.4 m 515.9055 50.4 l S
+n 0 25.2 m 515.9055 25.2 l S
+n 88.94923 0 m 88.94923 141.2 l S
+n 361.7269 0 m 361.7269 141.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.68504 233.974 cm
+Q
+q
+1 0 0 1 45.68504 198.874 cm
+q
+BT 1 0 0 1 0 26.1 Tm 11.7 TL /F2 9 Tf .121569 .164706 .188235 rg (How themes are made:) Tj /F1 9 Tf ( The AI proposes theme names and assigns each comment to one theme. A comment that fits no) Tj T* (theme goes to "Other", and themes with very few comments are marked low-confidence instead of being hidden. The AI only) Tj T* (labels and groups. It never writes or edits a customer's words.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 175.874 cm
+q
+.058824 .419608 .4 rg
+BT 1 0 0 1 0 2.5 Tm /F2 12.5 Tf 15 TL (4. What is in version 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 161.174 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2.7 Tm /F1 9 Tf 11.7 TL (Each must-have has a clear "done when" so I know when it is finished.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 39.68504 66.47402 cm
+q
+.058824 .419608 .4 rg
+n 0 91.2 515.9055 -15.2 re f*
+.901961 .945098 .937255 rg
+n 0 60.8 515.9055 -15.2 re f*
+.901961 .945098 .937255 rg
+n 0 30.4 515.9055 -15.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 78.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Must have \(v1\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.8284 78.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Done when) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 63.4 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CSV upload with presets) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.8284 63.4 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (PM can pick a preset or map columns, and the file loads in one attempt.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 48.2 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Data check) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.8284 48.2 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Empty rows, malformed rows and duplicates are shown with kept and removed counts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 33 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Themes with count and share) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.8284 33 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Every kept comment belongs to exactly one theme or "Other".) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 17.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Sentiment \(positive, negative, neutral\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.8284 17.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Each theme shows its sentiment split.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 2.6 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Evidence view with real quotes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.8284 2.6 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Every quote matches the source text exactly, with date and source.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .811765 .796078 RG
+.4 w
+n 0 91.2 m 515.9055 91.2 l S
+n 0 0 m 0 91.2 l S
+n 515.9055 0 m 515.9055 91.2 l S
+n 0 0 m 515.9055 0 l S
+n 0 76 m 515.9055 76 l S
+n 0 60.8 m 515.9055 60.8 l S
+n 0 45.6 m 515.9055 45.6 l S
+n 0 30.4 m 515.9055 30.4 l S
+n 0 15.2 m 515.9055 15.2 l S
+n 183.8284 0 m 183.8284 91.2 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.352941 0.407843 0.439216 rg
+BT
+1 0 0 1 487.536 790.8898 Tm
+(Working demo built) Tj
+T*
+ET
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+0.058824 0.419608 0.4 rg
+BT
+1 0 0 1 339.2245 779.8898 Tm
+(github\056com\057AashiBajpai19\057Voice\055of\055Customer\055Copilot) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057AashiBajpai19\057Voice\055of\055Customer\055Copilot)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 339.2245 776.8898 556 787.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 4027
+>>
+stream
+Gb!#_D0)1;')nJ00pSc>F1,lp&.#XMY**UAS%Bs3NP1g]X*be[O[KTd3s/N*^]'gr!JG!sfd9p-8Se^#RHEbum\dZE*cpkl1I%(nYufQD+)a=)q<WFI]YFj+om?DpqUlt:RQE7[QoO-g\ha]l8`2<NE2,B0iV.$FHXir81r*m=+(7DS\cMDNB,j?H`3+0)p:F!3_;pQgY&u%3U"F-`VO=O<"hX^)dgL?tQ!ODTX7W7r8$:m5ipl/1Q[CEQh]))9,ega6jFp>K"aEo"Fke[2r;[IWPHc(e2[Nbt"==ZLjMVKpG(C/f;hE8CG_R_n'^n'h6?e"nP>UE$R:]R^3cT)2J+>k;;6YC9f=Z[Rd\t,BC@OB^FJuEWj>8NEa7*_?!A<sMVglAPXTE42p[%5KJ7f7=-eOcl47C@N%068:H?&;iIN1IfR@e"5fQ&-m^%7"1N:GJ"0qRifisBe>E=fZjr.^e4iP)/$NMYK*kMd]E>2ZfGBpKNU]UBU-Q-+\IVn?I-?pVH]P2$AO@RcTh@+@TJ:(11nRnRLm(NQJmB1XG[@_'i(gXopV-+h9DEQ`HuKIG,KU:=M`WES9,E]t3SFbsCul`>+:^cEAC!:&<tcQVFK8\g0Aai/6:#?gim!rsn)bc[SZ4;UEi+KQ.;$n=0VRKl^jMQK!("G[f07\;<b#Hhq^L[($p9UUQkQ>*aWLkVp*^h+]<)Kb2>S#%884rJ;J2HjM[<@m0q:krG0.ilM#^6MSrG'RrUs.b<FqD]V8XP_qjQ-1A8I+ep:<.iMrC?.+<A$\!*].j%>rdB4W^d/3e,PJc`*&8m.N/1s:l!Mcps-@MhaOb;Kh_KA_%Ks=jU:o]X$g*J_e.$5c^->J=`U2RN:#U!HEOQ,(29(PEN?bpYFPhGN#,/BnC?Bkidfc`.:%Q'3BgPniVYRs6YhNNmPO-o'X[-_\1#$JRp<K$h%Qu1!*n/.s`7U`hgBRkrpLJYu9u%kJc6W&Ba3FPp>\PZ"jA)uINTioE5!)JO8,KELSR!aC9Jr#iC91$s#[i7HM%3*EiF$O2agA-XrCZSDMH,f_]\W5b>h/GVd,[1pnZ<u_MQ!HcVd[A'8OQ]qo'o>"7DRDIbVg\q8eis%&/9h37U^ThmS^<s%^.Le&!A^&mrph>#K#V<+j6%I#,F%0C<DNT]iULkatn_GC!'R2MmSYI<L\9lPl_[#ZiEK.)M?YN?IkCS!#*/<'RnNl<\sfmalU0gLDTchQTa#cNON_MgpcN25/oXjhNPS-e](S)Q?rngm_KDYWtH?,IHa5iFUq;<C]:s7qgme9mU;<eRH+Qup703=g1QUZRXUmk.DVPVrB'I<K/r<11[^48.HXb?VD_)4Xr:()F4smC_&9K=1V(06rgfla;'[92Dc:+si,[Jk^3f:Zn3tt:%_IBKaT@rD.Oq$%A09obLicMW2n4(gYsFN$r@]f@LI]OuVIaWJA0_f'Z^";YrntO\b4X=Vm<5:p%`o#]QfOR\n4KDE8tj0%,?Bmf8[Yg#ZHVE>F^0YT$BWcnf9Y<.CYM2u;V$P)E&2q7r5U8cp!rN5>192YF(Hr9:T\p^iEcJG69lWh:jK(mE/7tpiW_CD->(V)jfk)1<lrFo_;@LW%$uRTK-Kc/<d2dYm#N&k+BqtM>TsQK0hP,TjO5s(c:FqB0UrQPS?N)^Ud!15&q-6B)>6NVT2TFFm.YkZ?fV+,rAWDp/@$!e5`c#@Lc.%8F+[=q&kRaki2jHi10KFo((k,o.q6a`YAaZ2p^<$u`c(bDP9<M$B,D(8.Ck%(QQQ3e_$Yb_'WafU'CNfmGG9Y]DJ"2+dY&[YYcdan;r.j_L"FN9U&=I%@]]ssqV8lC6"KI`!XuGH5oUcC13![EEs+2tRO1/?<i=m9`d^i]n4GBT__=i7,O:63H)ZjA6N"WB.TXQsZ_`1</!5HW9bA\].^Z18(`^e<9SqAO7ccnY)EC6I0#jN##*Gbk5l(P_6K/*Z?_l/X8_-[&4.$.d')`X#NEu$!5R_3dV`Yb%S?DHAe*m0>`7uoMXqMSP7EOMB"[%<XPS-/^F<o8D"p95\+9g-&PiSEI4^X_2>]_h$3&,0.*VM:t8b3;"i4;r7.gWE::M&.0i7!3Ek9Bt1YcEY^HRreMf;CC'W?Pj4)dqj>q#H#)_-bKV"MA/,]m<8b>k7!1_qnCQTg0P6Ut?)1o7eX%h2]5^$)aMP@Jt?_Ho8mdf!;M'YYH[TYp-\*BUe#?JTB*U4"kciiNW3l5h<9WQGm2De8?VQ1UrEkBN!W9Q_dNQDq!-"@OZo3BHtaLVT*3&8Zft5c5_!RYu,bC,m"Qa_CWd5N5atS;JAJU6Q7qNFW_kg&WC+O$PMA.6l@^@7jR2!>-6Gik%^p3-8F?]3TO[-<`lVsd&+%_&03pcr>YC;(YLE&+1\.FZ?$QOqN!,;a.#Nldg$@\FJ$Kg!r7qP]@#")U)5YS&U)X`-NDk_(HB*eB]T.4GS3'r3-sXI>]Vb=(%!c5<29!.#HI)5Mn@!FPA5Ks.8aSh\Msc*FM=]6@l_p$jIg.U69eW?S65Li1#J&_5Q^ja9]7#^,u9Gf*!KoJU!4KM'kDfi5V>5oMriPba7/2lo,<D</$1-&'&kc%TRqo:)ug1n05&<?1!odX!JtGH'kNRZfHuZ\<O.*AKOFdHR"6jZ2``pYqB1^1<&V@Y.p84[2\2?`#P`oj6+b`,>W]Be2iSqS(2,u]DU>aR-p:hbhumi(b\mVtZuo9b5"9=/@HM/k'pBAJ\gCBeacU[h'9o@.oDRE9T1r:>BN;/A(fh=!:GJo$,^?49Ghc+5PK3lgj>Z<08fh[A='UY7V0'>od`m&fn(tVOc-WKM&CKp-*bIjHV'^M>obt,AlU-C(%dIKRhh*bK:#0i4$q?o/I&?E2Pkq\^GQ#7;\StH#\c:m]'(b6rPE"/DADObQ\,1"?7bW*fjY\*TjV@Q6bF"SsqkYsK5B3f':"?lSZ@68$g"V;S_k`ic_s#<t3N-?W%SE^hJ;OK0Z3Mgp?BlVYV6ChlbX4$`=sRgMh+sOJ6*7(',qD%$&.YW[C+iI;M>b&39#B.VGdaEj(=D0NCpbP2]\m?M$JP<Q<m@UtK`'DCW4G(reD2+ld$0<j1?3)"pecSAb\cDhbfPilB4#p'Vbtqo\"@EX:<1@%::s=pTLFq?AdXt2O]idh\p)9L`0AnZs(HR6)Xkk7N[.bka.9"5and&7coh-RUsAR%O(cMHLAdVRVB7ZSV&]ibWMX!`TGkuP0S)V:Ehi.L=#0#MhtX,?^eOr3DELHLqJ;0-d?+i<X\(X7k'YAE[r^\re(H`SF'.'d1h\"WW%5@F`S0a1/1N]/A@_oanXhpGOPRsu51qQ5gX*94$\pU2kXY@E&hHnh2rOA!7,Q\8/aV;^"2FYt&-jPsF[bJI?J;]55qOJIq=i4ihrJ@VZ3j(@\cB!hT;D\VT9d+h="%d`l_Xs6B,)[?\N7sG>'1<#`)S,,k![YhO0VDFB'-aZ3@5"V2p-KmI[SIE49_YL"p&]3JYgDZT\R6@bhf8k6UjKcR%cV4iOeHo/(0u*;Kj(<_#+l;ri>[@2Ul2ACPplKmc1ku$E-E[+:<:/RiU8+<3MR*c7@&FJXWaeqFJu$[FL=m\Kj%+h/(N*di?e\0LSt!cj&cM.oho_798>0'sa!,2HAD6a0e"),SY8mh&K!7pAKOEQ(:AL=oQQc+?kWSXiq[<"j^csNFo'tM)9u]nQ\?tdO`A^K?#HsabjF`456:;_KMs6,I"$Q>D^dI^/Iq]@H=+#Ca0(k%"<@[A0]D,m,Z!Gm#-mhmJ/<t^Ck?@RG#3?B`d!H$6aN:DM9M3]$Ir"bKmaP+Ou"DD-s=Yj)a_fmsfZWMJ?6?5^"LgbZk$K'a`poZ)-VMPt8Kto+/m,3D`.4hs);O/=Si5i$qCY&R2_nDGIjpKiQ/XT2^h)q+O"c2]#4>8+[kY;i]Lt%#A`M#Q1K$/&JE'7G+eE"C'E6i+^`!hV7g&C_^if(%%@\'76bpZ+#j/5!@Tlf`sKLWH&g^#jh7+A^C>d4'q$h~>
+endstream
+endobj
+13 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 4275
+>>
+stream
+Gb!l"=``=e&q9SYk[IOAFB1_IP$k;uC2GtkSOBnq1%C0.7_k**$c"G5^bl)iG0f(j6h)qmWi[l+U2\@6qY^2_"#g-<qKJ/*]UZj"Y8qReR*NM;/K^k)_p?eEIm:!:KQLX3NN2T9(Ut.9!R%smU$ps<2fYB#jE#X_WE/c_JM=<VE*[69*]ml!VD.p@MMQnT_,[HARIV?#jAI8/J4mEJnEN#-5Jcssg82,Ti7XF^KqlnhDV1J3f6Q?dV"c%D#@V#n@io%lY?H)\L9?RO4-PdIi[5>/i=ebs'ggg]f#/%"\AUU:a>qInG_Tl#DLC8s+4q6SB]>"W]Vg)()38a)p.>#R-f*0Qc]&%m]Ee,#4!1gegPc-?0%a>DgdVqq;1NHZpm>Y@hM4=b@`MbF3^:?%NS;`O^VfPu.D?t*Y-8mqCjAbmT"4P6\H5WY:_<5M7g4qqh8p*hCM]&%BC>D3_$VS+*1"-obG]qnEqSX.!U@\#;EW!BK$a]PBB5-@&UpGqHGMghFfK;LNG[QE'[p^2<tNKL9X>+g3NR7hc)VL8$,^F"(!d@G\gP@to^7gGPUg-EN9"LQcO,ID4F1\>\f2taCVdb"^qVG.M!giV(/dq-hCdk]<LeZ*/XHNq=c$Sg$jC>^M]N1k_tu!0Og/H!KPHptZ4%b<.Tg"BR2$p^#PH8>CSKr/``r=^@H=,;3U([0^<J/_S+3#9XS@t?X?^($)_.EdUdh(r'^U8ZF'BCCM]SIG<#"Q<[Eq3Og-TBq<s9ingLDA.TS&GBfe)Jjg&WUB#HYl=_?pm[,["pE<,A[%ae)u1J[61q/)c50QPE;AC^p*[dLFS-pH\2j>X%WcGS\Dg[.8,07V&d6!1q>/6<uD^Z7&&%X.ogP'60?sL<E0P@C0=VE1.0AnNWqT0>e1h@8,nHqs+V&GiNm^IJZN^%CE!*`spfKjPLb<8[)ajH&cWi@UC_6<+%/?'))^A^pjIDKmk.KCP,-h(.lq.HGMdd2"DV&@e^3Y2<k9)XBb-MDVMMq?=&.1dYocR1dn'de))sqC-@aR4-(=]Wsa@'<I+F3UAojJ]-%9`>c&eDQ?gP/Sf]-E^<!m6&5.^0#=Vp[#M'O$5e!N8#p<e.gon+!JuhZ7H%)G-JMcF(Z6:312+o2U"aXdQTZ:IM)nq@%5I2b(H=Q`^PQ_s@$<`R<O,E\Y3[Tt<&T\@>-;5EqG^(ul43>*C\O)A&o,J(SJ&p25p8LmP<MRNA+nrr*j*<?<b(Spd8]\=67QKUY.<?312If&3\4gA)=A?8,n;`!9[;h#E`Z,dE<]->_B<jjup@*JC+*g$=o3.dl6N8*:BH_gS=m"*DJ@Lrj?R@=NJ;>QZ]l@U3LKm@p`o'5t*\gW7Z7%P]<Z#*#%oRaNg)U\\=%I/o1D:)*h15`.`&KJsB=9.>D8\CYIn2PH-Bc&oF3"5eMI0$;SlW,.Tao9"hcu9"^e3a/)l0k`@V!Oj`rp/GA--u'pH-^`KOkI=f>.gb1-#P`ou&),$D-XD>oigGj_&[OBN]t3,h#BJK,ScG5B;<%TQ/u92<%^pb8#kUeRC99,8*0j5aKAq3VNUrY-`UjOPf+(s+Z$>-2a[)aJ^Dq(:E'?'i=%,R@nI6l6pp>-W@UGcl-MSPh_lH4D%Ugk7R:QLKA/YKTQj5__PZ];_T/ri-eW<Jl5Wc7VOWMM(b)8YrKc#;<C)m5tBF]]-r!mYflC\f_[2us7FMR]7H"GLQ4/3"^m<;,C:EILL6VrPZW'c3,)UV0IILCeX,[k-%"[Z]l@iNVFMGDD$P@>]rY#ZQVCJYF4m's/dDjja6mMeU:KW./5:oE-/7:(7rtE=XD:1oX89??(tb<7l/Uo[Jk_-pZ+9)nY0gY:7s!&=LPruT.i@*i*40qfZ)*P2:m^?7@Ac53XBAY"F_5*:D5D!'L'Fj(AV*K\Z,cf#`Beua+&a/$m*St4_9ofI3bPcqkF>PNRkttopH%,59:o.[4):TiX)t6AeX]J*k:_efWmsm4L*I79:FQ%)V;)c]fSfeqOc)&m5_e6k9df(kbirZF:Ws:BqkEI:cBkQ5$=0;WVhbr/WLVETK*:F@_ZPg96,_KoAspVY*sh@_6)j<4b:ae@'&^Z<#B;8T7F<R(6uoiP>V\_kYY$4%M>sItl.r&"7'&e63&qeoHF)&r\1%75cP=P+?Wq%R^Sp[-VNH6D/I2gpnA1'nLhUY%Mf1J.#*&D4":Gs=pP_^$7MfN5!J.;7$EPC>b^[rIcEgF8cd&&P5lSrib*@!JZaQ&A&sugDd+,?3BPMb/\uGlhp:sJOK>)$5VWuMd]iFl.TfZpb(+SoSj8s\.m0p7ISrp)$\XGEk<QeBQZUEDIqaC+<HUYgjoSFtNNU:jkNMLfPJ*r)P%lFZ3?X82L&MR7ar_EOHpY"qga]e1/(J;(-D-"ip$A9'pg46)rirF=Nj)4YJ?"gNtJL=_/4PGD&UFl]C[ihnnDkQZ<:jrBG[l!IV_"I@jiNM]s]u"+uXs=pPL^IX<]PbriiX8A(`d)sXp;DltBi"]T,MM;:fkp?Ms/^)*5%34DXL6AhS"I+;a_gW@07DaP)55//V-YVL&i)9)?_LHP&hps;%TKI/5BEi?^jSfSF1aNPq"c,=_(egC[8/&oG>+>X:CnjOl'"Xq-@A3O,s6>EK)cDnF&O8KBVM/.!sInD*aQFZ697J,a>W>MYq1%$m0+mZaXh$a#$X"S5^\F'EjLuZ89;TALk)`^M%;%AmK\4>['-[@A#*K`[%\[+ZIPElBqt.Jef1SV+[0u7Xtr7SqI%FD_/YMUCH-AlG3FpmgQjpWn9$,sR#X4b1aCY6kn2:76nY0H&uh2cpRNWmVH%sN\S$#8GAH`U0c[QIQKa&jG6kZsENq2\pOPr`(S]k3a7H]a[6`4AbsSlMH>MXj:Z-I\FgJ""6FtW'=t*[A,';!A[]JgO=Wa=NIF34BcH.4@dasI9S[$Y._QqPEbaa0W8IUS624LZ?Rr!0B8nl"2?_(YWEB">okRdj58tDQ\M1&hi`AG)cOL0'aH+Rqn)DED)P8tYe_O`Z6NB<:h/,#AlEi.arPRb(UTiNJ-D/7MUU,bE>7irX1cmoX`;q)YW\]Sfsna,_)Z,rU6ijT;QGNdsA1#K,=rm<"?5Jc8YVS$nd-Cmn+F4hJIHSa;>irYRs;5&*8m=3<lIe(VXh1)+?V2:J7/9*U*BYq*:O]F+lHt[+-9LY2)S!`uQ>2C@5"ct#\OG9jR902T<"Of>E=pm-9BHd-^,LRm4VjW*)hkJG6>4PBX:/?/&R(4rQ0]Z3rh@j[.7,/Ga0C%6okcHKIAbEE=9,@bM1JdVe)W)7'c'CDOb2mZcisNUG3<gU?&L5/p!)t-sEjiBZMXMBCbFD":4n*u:;G^ll]DZ]JO4k/Qmer:2k]Zh4H4QFKKJGk@&i/5'!oYiX,NA7LF-rXe2+jlqoM=?4^+lKp'TrmiT$PKCZ)p%B-gu@g1PHTJDbl\hiiO))d%+r(jj`'aq&RrhQ;dG@5Yb'A5g61qf6+^=m;BCWI(.ilf^7Ntb]UD,h<mbA45B7ILE#(;d<<!GoY9#Fp'u8X]n>-Y-Zfhue[?rU6![9+o\ZU*J_%feJe(12R(Rt3=l7(g:VSLN6t50Ri@83m=Q.oAh*Ya;'ZihLmeAQpjLgYF^KIU!Trcm:kF<*,G]K(-jRIIk6i\.:Tmu4Y2[Oj/>9*`<:/@C(#26O?cXjZRUdqHfM.Q9b4cqFp+qpG%Ol>Jt`%9h%@J;lUg/b6X^JJM&k*ghgI9@96nrc%b+t-^#L]%33lmI3r^;-W%q1;)0[\DqnVN#rFDCI>lNmuULZgeDaBWLNFBu,_'WcrE^M,MMNkC8i>H"8M)iN7dZ=Z`EjOOi7WD&*NQ]n0<EYAW8e<$3/oQ<o4C(>h<i#Q:H+f3G;_*r],N>2%I:^EE8>[t=B7fDV;(Z8]eR)Vdmt'pPRF*bhL3RrLru.0(Q>`McD'(#3%DOO$T4d*oBM'H8QICMUh7oAu)!<DVP[f15]0#,,'Ae=oC/Lg=*'n&#S%AcHQ,9o3d>RP-_ll?bYI+i%]A6t7KR;XFFH7R%@MRp8G<N,qK%`Ac[=kgMNjIWiJ8b=X!UIpDlf[V[gj9UmP.:(N(/1l'ZAT=iKFc8_-_kWO@Q.cW>f]\!>4)p\(C_NZ>W'F0GYb#n()Oi1i9C0fG;&[*Er1dba]p$VY-Fh?IHjQguOn,A>kkLN.LhA_A5c8LW)\hJH9!JMmQ&0>auk]%D*qcaWcmm:]+$UT3\G0;V[C=-c%>p$Fl@fS8Hq_("=-,o~>
+endstream
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 18 0 R
+/F2 8 0 R
+/F2-0 19 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 20 0 R 21 0 R ]
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 5845
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.352941 .407843 .439216 rg
+BT 1 0 0 1 39.68504 22.67717 Tm (Voice of Customer Copilot - PRD) Tj T* ET
+BT 1 0 0 1 530.2386 22.67717 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 45.68504 786.874 cm
+q
+.058824 .419608 .4 rg
+BT 1 0 0 1 0 2.5 Tm /F2 12.5 Tf 15 TL (9. How I would validate it) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 772.174 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2.7 Tm /F1 9 Tf 11.7 TL (This is a concept, so I treat my assumptions as things to test, not facts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 39.68504 672.674 cm
+q
+.058824 .419608 .4 rg
+n 0 96 515.9055 -15.2 re f*
+.901961 .945098 .937255 rg
+n 0 55.6 515.9055 -25.2 re f*
+.901961 .945098 .937255 rg
+n 0 15.2 515.9055 -15.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 83.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (When) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76.15938 83.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (What I do) Tj T* ET
+Q
+Q
+q
+1 0 0 1 283.7076 83.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Pass / stop rule) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 68.2 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Weeks 1-3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76.15938 58.2 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Interview 6 PMs or APMs about how they handle) Tj T* (feedback today.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 283.7076 58.2 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL -0.031604 Tw (Go ahead if at least 4 of 6 say this is a weekly pain and describe) Tj T* 0 Tw (doing it by hand.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 43 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Weeks 4-5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76.15938 43 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Build a clickable prototype and test it with 5 of them.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 283.7076 33 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL -0.062004 Tw (Go ahead if at least 4 of 5 finish the flow and say they would use) Tj T* 0 Tw (it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 17.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Weeks 6-10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76.15938 17.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Build v1 only if both checks pass.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 283.7076 17.8 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (If not, change the idea or stop.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 2.6 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (After that) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76.15938 2.6 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Run a small pilot.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 283.7076 2.6 cm
+q
+.121569 .164706 .188235 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Measure the metrics in section 6.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .811765 .796078 RG
+.4 w
+n 0 96 m 515.9055 96 l S
+n 0 0 m 515.9055 0 l S
+n 0 0 m 0 96 l S
+n 515.9055 0 m 515.9055 96 l S
+n 0 80.8 m 515.9055 80.8 l S
+n 0 55.6 m 515.9055 55.6 l S
+n 0 30.4 m 515.9055 30.4 l S
+n 0 15.2 m 515.9055 15.2 l S
+n 71.15938 0 m 71.15938 96 l S
+n 278.7076 0 m 278.7076 96 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 12.5 Tf
+15 TL
+ET
+0.058824 0.419608 0.4 rg
+BT
+1 0 0 1 40 646.8898 Tm
+(10\056 Working demo \050built\051) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+0.121569 0.164706 0.188235 rg
+BT
+1 0 0 1 40 628.8898 Tm
+(To make the idea concrete before the interviews\054 I built a working concept demo of the v1 flow\072 upload\054 data check\054 themes with) Tj
+T*
+ET
+BT
+1 0 0 1 40 616.3898 Tm
+(count and sentiment\054 evidence view with exact\055match quote verification\054 flag\054 acted\055on note and export\056) Tj
+T*
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+0.121569 0.164706 0.188235 rg
+BT
+1 0 0 1 40 599.8898 Tm
+(Live demo\072 ) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+0.058824 0.419608 0.4 rg
+BT
+1 0 0 1 90.013 599.8898 Tm
+(https\072\057\057aashibajpai19\056github\056io\057Voice\055of\055Customer\055Copilot\057) Tj
+T*
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+0.121569 0.164706 0.188235 rg
+BT
+1 0 0 1 40 586.8898 Tm
+(Code and README\072 ) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+0.058824 0.419608 0.4 rg
+BT
+1 0 0 1 128.002 586.8898 Tm
+(https\072\057\057github\056com\057AashiBajpai19\057Voice\055of\055Customer\055Copilot) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+0.121569 0.164706 0.188235 rg
+BT
+1 0 0 1 44 568.8898 Tm
+(\055) Tj
+T*
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 54 568.8898 Tm
+(Real in the demo\072 ) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 131.517 568.8898 Tm
+(data check \050empty\054 junk\054 duplicate and malformed rows\054 email and phone masking\051\054 exact quote check) Tj
+T*
+ET
+BT
+1 0 0 1 54 556.3898 Tm
+(against the source file\054 flags\054 notes and a formula\055safe export\056) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+0.121569 0.164706 0.188235 rg
+BT
+1 0 0 1 44 541.8898 Tm
+(\055) Tj
+T*
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 54 541.8898 Tm
+(Stand\055in in the demo\072 ) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 148.509 541.8898 Tm
+(themes and sentiment use simple keyword rules instead of AI\054 so theme accuracy \050target about 80\045\051 is) Tj
+T*
+ET
+BT
+1 0 0 1 54 529.3898 Tm
+(not yet measured\056) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+0.121569 0.164706 0.188235 rg
+BT
+1 0 0 1 44 514.8898 Tm
+(\055) Tj
+T*
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 54 514.8898 Tm
+(Not in the demo\072 ) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 127.503 514.8898 Tm
+(near\055duplicate detection\054 merge suggestions\054 Hinglish accuracy testing and file downloads\056) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+0.121569 0.164706 0.188235 rg
+BT
+1 0 0 1 44 500.3898 Tm
+(\055) Tj
+T*
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 54 500.3898 Tm
+(Not validated yet\072 ) Tj
+T*
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 131.517 500.3898 Tm
+(the demo has not been tested with PMs\056 The interviews in section 9 come first\056) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057aashibajpai19\056github\056io\057Voice\055of\055Customer\055Copilot\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 90.013 597.8898 320.107 608.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057AashiBajpai19\057Voice\055of\055Customer\055Copilot)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 128.002 584.8898 367.591 595.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000134 00000 n 
+0000000183 00000 n 
+0000000445 00000 n 
+0000012611 00000 n 
+0000012718 00000 n 
+0000012825 00000 n 
+0000012937 00000 n 
+0000013049 00000 n 
+0000013282 00000 n 
+0000013484 00000 n 
+0000017604 00000 n 
+0000017646 00000 n 
+0000017848 00000 n 
+0000022216 00000 n 
+0000022489 00000 n 
+0000028387 00000 n 
+0000028495 00000 n 
+0000028608 00000 n 
+0000028846 00000 n 
+trailer
+<<
+/Size 22
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+29082
+%%EOF
