@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Voice of Customer Copilot – MVP demo</title>
+<meta name="claude:search" content="Working demo of a Voice of Customer Copilot: upload a CSV of customer reviews, see a data check, recurring themes with counts and sentiment, exact verified quotes, flags, decision notes and an export. Product manager tool concept. Uses keyword rules in place of AI.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Newsreader:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#eef3f0;--surf:#fbfdfc;--ink:#15302a;--mut:#5b6e68;--line:#cfdcd6;--acc:#6b2c5a;--accsoft:#ecdde8;--pos:#2f7d5b;--neu:#9aa7a2;--mix:#c99a2e;--neg:#b3412f;--warn:#fff4d6;--warnt:#6b4b00;
+--sans:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;--ser:'Newsreader',Georgia,'Times New Roman',serif}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+:root{color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1c18;--surf:#162722;--ink:#e3eeea;--mut:#9fb3ac;--line:#2a403a;--acc:#e2a6cf;--accsoft:#3a2434;--warn:#3a3012;--warnt:#f0d58a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1c18;--surf:#162722;--ink:#e3eeea;--mut:#9fb3ac;--line:#2a403a;--acc:#e2a6cf;--accsoft:#3a2434;--warn:#3a3012;--warnt:#f0d58a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+main{max-width:1080px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:18px;margin:0 0 10px}
+.lead{max-width:60ch;color:var(--mut);margin:0 0 18px}
+.note{background:var(--warn);color:var(--warnt);padding:10px 12px;border-radius:8px;font-size:14px;margin:12px 0}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--surf);border:1px dashed var(--line);border-radius:12px;padding:14px}
+button,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--surf);border-radius:8px;padding:8px 14px}
+button.pri{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.chip{background:var(--surf);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.chip b{font-weight:800}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px;align-items:start}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.theme{display:block;width:100%;text-align:left;margin:0 0 8px;padding:12px 14px;border-radius:10px}
+.theme[aria-pressed=true]{border-color:var(--acc);background:var(--accsoft)}
+.theme .t{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.theme .s{color:var(--mut);font-size:13px;margin-top:2px}
+.sent{display:flex;height:8px;border-radius:4px;overflow:hidden;margin-top:8px;background:var(--line)}
+.sent i{display:block;height:100%}
+.pane{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:16px}
+blockquote{margin:0 0 14px;padding:0 0 12px;border-bottom:1px solid var(--line)}
+blockquote p{font:italic 19px/1.45 var(--ser);margin:0 0 6px}
+.meta{font-size:13px;color:var(--mut);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ok{color:var(--pos);font-weight:600}
+.tag{background:var(--accsoft);color:var(--acc);border-radius:6px;padding:1px 8px;font-size:12px}
+.flagged{border-color:var(--neg)!important;color:var(--neg)}
+textarea{width:100%;min-height:64px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
+.acted{display:flex;gap:8px;align-items:center;margin:8px 0}
+.empty{color:var(--mut)}
+</style>
+</head>
+<body>
+<main>
+<h1>Voice of Customer Copilot</h1>
+<p class="lead">Upload a CSV of customer comments. Get recurring themes, each backed by exact quotes you can check against your file.</p>
+<div class="note">Demo build: themes and sentiment come from simple keyword rules, standing in for the AI step in the PRD. The data check, exact-quote verification, flags, notes and export are real and run in your browser. Your file never leaves this page.</div>
+
+<div class="bar">
+<label>CSV file <input type="file" id="file" accept=".csv,text/csv"></label>
+<button class="pri" id="sample">Try sample (skincare reviews)</button>
+<label id="colwrap" hidden>Review column <select id="col"></select></label>
+</div>
+<div id="msg" role="status"></div>
+<div id="out" hidden>
+<div class="chips" id="chips"></div>
+<div id="warns"></div>
+<div class="grid">
+<section><h2>Themes</h2><div id="themes"></div></section>
+<section class="pane" aria-live="polite"><div id="ev"><p class="empty">Pick a theme to read the real comments behind it.</p></div></section>
+</div>
+<p><button id="exp">Export themes and quotes</button></p>
+<div id="expbox" hidden><textarea id="expta" readonly style="min-height:140px"></textarea><p><button id="cp">Copy CSV</button> Paste into a file named themes.csv.</p></div>
+</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const THEMES=[
+{n:'Customer support',r:/\b(support|refund|return|replac|customer care|customer service|ticket|no response|got back)/g},
+{n:'Skin reaction',r:/\b(burn|sting|rash|break me out|broke me out|breakout|itch|irritat|allerg|pimple|red\b|jalan)/g},
+{n:'Delivery & packaging',r:/\b(deliver|shipping|shipped|courier|parcel|package|packaging|arriv|late\b|delay|leak|crushed|damaged|box|aayi)/g},
+{n:'Price & value',r:/\b(price|expensive|cost|worth|cheap|value|money|discount|sale)/g},
+{n:'Fragrance & texture',r:/\b(smell|scent|fragrance|texture|sticky|greasy|absorb|overpower)/g},
+{n:'Results',r:/\b(work|result|glow|hydrat|improv|difference|fade|smooth|dry)/g}];
+const POS=/\b(love|great|good|amazing|glow|smooth|happy|best|perfect|nice|lovely|fast|accha|worth it|hydrated|improvement)/g;
+const NEG=/\b(burn|sting|rash|late\b|delay|broke|leak|bad|worst|waste|expensive|terrible|never|irritat|nightmare|damaged|crushed|no response|nobody|no difference|overpowering|sticky|greasy|headache|hard to justify|bahut late|jalan)/g;
+const HING=/\b(accha|bahut|nahi|hai|aayi|mujhe|bilkul|chala|pe)\b/i;
+let S={rows:[],hdr:[],lines:[],keep:[],themes:[],sel:null,stats:{},flags:{},acted:{}};
+try{const o=JSON.parse(localStorage.getItem('voc-demo')||'{}');S.flags=o.flags||{};S.acted=o.acted||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('voc-demo',JSON.stringify({flags:S.flags,acted:S.acted}))}catch(e){}};
+
+function parse(t,d){const rows=[];let r=[],f='',q=false;
+for(let i=0;i<t.length;i++){const c=t[i];
+if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+else if(c==='"')q=true;else if(c===d){r.push(f);f=''}
+else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;r.push(f);rows.push(r);r=[];f=''}
+else f+=c}
+if(f!==''||r.length){r.push(f);rows.push(r)}return rows}
+function delim(t){const l=t.split(/\r?\n/)[0]||'';let b=',',m=-1;for(const d of [',',';','\t','|']){const n=l.split(d).length;if(n>m){m=n;b=d}}return b}
+function maskPII(s){let n=0;s=s.replace(/[\w.+-]+@[\w-]+\.[\w.-]+/g,()=>{n++;return '[email]'});s=s.replace(/(\+?91[\s-]?)?\b[6-9]\d{9}\b/g,()=>{n++;return '[phone]'});return[s,n]}
+function sentiment(t){const l=t.toLowerCase(),p=(l.match(POS)||[]).length,n=(l.match(NEG)||[]).length;return p&&n?'mixed':p?'positive':n?'negative':'neutral'}
+
+function load(text,name){
+const msg=$('msg');msg.innerHTML='';
+if(name&&!/\.csv$/i.test(name)){return fail('Please upload a .csv file. In Excel, use Save As, then CSV.')}
+text=text.replace(/^\uFEFF/,'');const d=delim(text);
+const all=parse(text,d).filter(r=>r.length);
+if(all.length<2)return fail('No reviews found in this file. Try the sample to see how it works.');
+S.hdr=all[0].map(h=>h.trim());S.rows=all.slice(1);S.d=d;
+let best=0,bl=-1;S.hdr.forEach((h,i)=>{const L=S.rows.slice(0,200).reduce((a,r)=>a+((r[i]||'').length),0);if(L>bl){bl=L;best=i}});
+$('col').innerHTML=S.hdr.map((h,i)=>`<option value="${i}" ${i===best?'selected':''}>${esc(h||'Column '+(i+1))}</option>`).join('');
+$('colwrap').hidden=false;
+if(d!==','){msg.innerHTML=`<div class="note">Read as ${d==='\t'?'tab':d===';'?'semicolon':'pipe'}-separated.</div>`}
+analyse()}
+function fail(m){$('msg').innerHTML=`<div class="note">${esc(m)}</div>`;$('out').hidden=true;return false}
+
+function analyse(){
+const ci=+$('col').value,H=S.hdr,lc=n=>H.findIndex(h=>new RegExp(n,'i').test(h));
+const di=lc('date|time'),si=lc('source|platform|channel');
+const st={total:S.rows.length,empty:0,malformed:[],junk:0,dup:0,masked:0,hing:0};
+const seen=new Set(),keep=[];
+S.rows.forEach((r,idx)=>{const line=idx+2;
+if(r.every(c=>!c.trim())){st.empty++;return}
+if(r.length!==H.length){st.malformed.push(line);return}
+const raw=r[ci].trim();
+if(!raw){st.empty++;return}
+const words=raw.split(/\s+/).length;
+if(words<3||!/[a-z\u0900-\u097F]/i.test(raw)||/^https?:\/\/\S+$/i.test(raw)){st.junk++;return}
+const k=raw.toLowerCase();if(seen.has(k)){st.dup++;return}seen.add(k);
+const[m,n]=maskPII(raw);st.masked+=n;
+keep.push({id:'r'+line,line,text:m,date:di>=0&&r[di].trim()?r[di].trim():'date not available',source:si>=0&&r[si].trim()?r[si].trim():'source not available',sent:sentiment(m),hing:HING.test(m)})});
+// themes
+const map={};
+keep.forEach(c=>{const l=c.text.toLowerCase();
+const sc=THEMES.map(t=>({n:t.n,k:(l.match(t.r)||[]).length})).filter(x=>x.k>0).sort((a,b)=>b.k-a.k);
+c.theme=sc.length?sc[0].n:'Other';c.second=sc.length>1?sc[1].n:null;
+if(c.hing)st.hing++;
+(map[c.theme]=map[c.theme]||[]).push(c)});
+// exact-match quote check
+let dropped=0;
+Object.keys(map).forEach(k=>{map[k]=map[k].filter(c=>{const src=maskPII(S.rows[c.line-2][ci].trim())[0];const ok=src===c.text;if(!ok)dropped++;return ok})});
+st.dropped=dropped;st.kept=keep.length-dropped;
+S.themes=Object.entries(map).map(([n,cs])=>({n,cs,cnt:cs.length,share:cs.length/Math.max(st.kept,1),
+ s:['positive','neutral','mixed','negative'].map(x=>cs.filter(c=>c.sent===x).length)})).sort((a,b)=>(a.n==='Other')-(b.n==='Other')||b.cnt-a.cnt);
+S.stats=st;S.sel=null;render()}
+
+function render(){
+const st=S.stats;$('out').hidden=false;
+$('chips').innerHTML=[['Rows read',st.total],['Kept',st.kept],['Empty',st.empty],['Junk (not analysed)',st.junk],['Exact duplicates removed',st.dup],['Malformed skipped',st.malformed.length],['Emails/phones masked',st.masked]].map(([a,b])=>`<span class="chip">${a}: <b>${b}</b></span>`).join('');
+let w='';
+if(st.malformed.length)w+=`<div class="note">Skipped rows with the wrong number of columns (line ${esc(st.malformed.join(', '))}). Fix them in your file and upload again if you need them.</div>`;
+if(st.kept<30)w+='<div class="note">Fewer than 30 reviews, so patterns are not reliable. Themes are marked low-confidence.</div>';
+const oth=S.themes.find(t=>t.n==='Other');if(oth&&oth.share>.3)w+='<div class="note">Some themes may be missing: over 30% of comments are in Other.</div>';
+if(st.hing)w+=`<div class="note">${st.hing} comment(s) look like Hinglish. Results for them are low-confidence.</div>`;
+$('warns').innerHTML=w;
+$('themes').innerHTML=S.themes.map((t,i)=>{const tot=t.cnt||1,col=['--pos','--neu','--mix','--neg'];
+return `<button class="theme" data-i="${i}" aria-pressed="${S.sel===i}"><div class="t"><span>${esc(t.n)}</span><span>${t.cnt} · ${Math.round(t.share*100)}%</span></div>
+<div class="s">${S.acted[t.n]&&S.acted[t.n].on?'Acted on · ':''}${t.cnt<5||st.kept<30?'Low confidence':'Positive '+t.s[0]+', neutral '+t.s[1]+', mixed '+t.s[2]+', negative '+t.s[3]}</div>
+<div class="sent" title="Sentiment split">${t.s.map((v,j)=>`<i style="width:${v/tot*100}%;background:var(${col[j]})"></i>`).join('')}</div></button>`}).join('');
+document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>{S.sel=+b.dataset.i;render()});
+evidence()}
+
+function evidence(){
+const t=S.themes[S.sel];if(!t){$('ev').innerHTML='<p class="empty">Pick a theme to read the real comments behind it.</p>';return}
+const a=S.acted[t.n]||{on:false,note:''};
+$('ev').innerHTML=`<h2>${esc(t.n)} <span class="meta">${t.cnt} comments</span></h2>
+<label class="acted"><input type="checkbox" id="on" ${a.on?'checked':''}> Mark as acted on</label>
+<textarea id="note" placeholder="Short note: what did you decide?">${esc(a.note)}</textarea>
+<p><button class="pri" id="sv">Save note</button> <span id="ok" class="ok"></span></p>
+${t.cs.map(c=>`<blockquote><p>“${esc(c.text)}”</p><div class="meta"><span>${esc(c.date)} · ${esc(c.source)}</span><span class="ok">✓ matches source row ${c.line}</span>
+<span>${c.sent}</span>${c.second?`<span class="tag">also: ${esc(c.second)}</span>`:''}${c.hing?'<span class="tag">Hinglish · low confidence</span>':''}
+<button data-f="${c.id}" class="${S.flags[c.id]?'flagged':''}">${S.flags[c.id]?'Flagged as wrong theme':'Flag wrong theme'}</button></div></blockquote>`).join('')}`;
+$('sv').onclick=()=>{S.acted[t.n]={on:$('on').checked,note:$('note').value};save();$('ok').textContent='Saved';render()};
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{const k=b.dataset.f;S.flags[k]=!S.flags[k];save();evidence()})}
+
+function safe(v){v=String(v);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'}
+$('exp').onclick=()=>{const L=[['theme','theme_count','share','acted_on','note','quote','date','source','flagged'].join(',')];
+S.themes.forEach(t=>{const a=S.acted[t.n]||{};t.cs.forEach(c=>L.push([t.n,t.cnt,Math.round(t.share*100)+'%',a.on?'yes':'no',a.note||'',c.text,c.date,c.source,S.flags[c.id]?'yes':'no'].map(safe).join(',')))});
+$('expta').value=L.join('\n');$('expbox').hidden=false};
+$('cp').onclick=()=>{const t=$('expta');t.select();try{navigator.clipboard.writeText(t.value).catch(()=>document.execCommand('copy'))}catch(e){document.execCommand('copy')}$('cp').textContent='Copied'};
+$('col').onchange=analyse;
+$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;
+if(!/\.csv$/i.test(f.name))return fail('Please upload a .csv file. In Excel, use Save As, then CSV.');
+const rd=new FileReader();rd.onload=()=>{let t;try{t=new TextDecoder('utf-8',{fatal:true}).decode(rd.result)}catch(x){t=new TextDecoder('windows-1252').decode(rd.result)}load(t,f.name)};rd.readAsArrayBuffer(f)};
+
+const SAMPLE=[
+["Delivery took 11 days and the package arrived crushed.","Nykaa"],["Ordered on the 3rd, shipping was late again. Third time this year.","Google"],
+["The courier never called and the parcel came a week after the promised date.","Tira"],["Bottle leaked inside the box, half the serum was gone.","Nykaa"],
+["Fast delivery, got it in two days!","Tira"],["Package was damaged but the toner inside was fine.","Google"],
+["Burns my skin the moment I apply it. Had to wash it off.","Reddit"],["Smells great but burns my skin around the nose.","Nykaa"],
+["Broke me out within three days, tiny pimples on my cheeks.","Reddit"],["Slight stinging for a minute, then fine. Nothing serious.","Tira"],
+["My skin turned red and itchy after two uses.","Google"],["Gave me a rash on my neck. Patch test first, people!","Reddit"],
+["My skin looks so hydrated and glowing after two weeks. Love it.","Nykaa"],["Works well on dry patches, noticeable improvement in a week.","Tira"],
+["Honestly saw no difference after a month.","Google"],["The dark spots have started to fade, really happy with the result.","Nykaa"],
+["Great for my dry skin, feels smooth all day.","Tira"],["Too expensive for a 30 ml bottle, not worth the money.","Google"],
+["Price went up again this month, hard to justify.","Nykaa"],["Good value during the sale, I bought two.","Tira"],
+["Cheaper options work just as well in my opinion.","Reddit"],["The scent is too strong and gave me a headache.","Google"],
+["Texture is sticky and takes forever to absorb.","Nykaa"],["Lovely light texture, absorbs quickly.","Tira"],
+["Fragrance is nice but overpowering for a face product.","Google"],["Feels greasy under sunscreen.","Reddit"],
+["Asked for a refund on 5 Nov and still no response from customer care.","Google"],["Support replied in an hour and replaced the damaged bottle. Great service.","Nykaa"],
+["Return process is a nightmare, three emails and no answer.","Tira"],["Raised a ticket twice, nobody got back to me.","Google"],
+["Bought this as a gift for my sister.","Nykaa"],["My cousin recommended this brand to me.","Tira"],
+["Product accha hai but delivery bahut late aayi","Google"],["Mujhe skin pe jalan hui, bilkul nahi chala","Reddit"],
+["Great product but call me at 9876543210 about my refund, email asha.k@example.com","Google"],
+["=HYPERLINK(\"http://x.example\",\"click\") burns my skin","Reddit"],
+["","Nykaa"],["👍👍","Tira"],["ok","Google"],["https://nykaa.com/p/1234","Nykaa"],
+["ordered on the 3rd, SHIPPING WAS LATE AGAIN. third time this year.","Reddit"],["Too expensive for a 30 ml bottle, not worth the money.","Google"]];
+$('sample').onclick=()=>{const q=s=>'"'+s.replace(/"/g,'""')+'"';
+const L=['review,date,source'];SAMPLE.forEach((r,i)=>L.push(q(r[0])+',2026-11-'+String(1+i%28).padStart(2,'0')+','+r[1]));
+L.push('this row,is broken');load(L.join('\n'),'sample.csv')};
+</script>
+</body>
+</html>
